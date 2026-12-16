@@ -29,5 +29,6 @@ Mainly what's here right now is:
 1. [AI utilities](cbc-results/data-processing/ai) to help extract data from submitted count sheets, created CSVs from that, and generate summaries.
 1. [Google Apps Scripts](cbc-results/data-processing/google-app-scripts) to help process CBC data in Google Sheets (checking results from AI transcribed totals).
 1. Scripts to help with [participant management](participant-utils), and documentation/examples of my process and tools I use for that.
+1. A [checklist tool](checklist-utils) that records pending shared eBird checklists before they are accepted, and checks their species against the count form.
 
 This is still very much a work in progress. I will add more documentation and examples as I get time.
