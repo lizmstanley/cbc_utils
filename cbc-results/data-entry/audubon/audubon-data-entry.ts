@@ -296,8 +296,7 @@ async function enterChecklistCount(page: Page, speciesRow: CbcResultRow) {
             pressEnter: false
         });
     } catch (err) {
-        // @ts-ignore
-        if (err.message && err.message.includes(`Error: Error: failed to find element matching selector ${countSelector}`)) {
+        if (err instanceof Error && err.message.includes(`Error: Error: failed to find element matching selector ${countSelector}`)) {
             const notFound = await page.$eval("#gvBirdChecklist_DXMainTable", (el) => el.textContent.includes("No data to display"));
             if (notFound) {
                 console.log(`WARNING: Unable to find species ${speciesRow.value} on website checklist, check your CBC results and/or enter it manually.`);

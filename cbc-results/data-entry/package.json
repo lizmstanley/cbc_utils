@@ -6,8 +6,8 @@
   "repository": "github:lizmstanley/cbc-utils",
   "license": "GPL-3.0-or-later",
   "type": "module",
-    "engines": {
-    "node": ">=25.0.0"
+  "engines": {
+    "node": ">=26.0.0"
   },
   "scripts": {
     "build": "npm run clean && tsc",
@@ -16,33 +16,41 @@
     "start-audubon": "tsx audubon/audubon-data-entry.ts",
     "start-mou": "tsx mou/mou-data-entry.ts",
     "format": "prettier . --write",
-    "lint": "eslint src/**/*.ts",
-    "lint:fix": "eslint src/**/*.ts --fix"
+    "lint": "eslint \"**/*.ts\"",
+    "lint:fix": "eslint \"**/*.ts\" --fix"
   },
   "dependencies": {
     "csvtojson": "^2.0.14",
-    "csv-parser": "^3.2.0",
-    "dotenv": "^17.2.3",
-    "puppeteer": "^24.34.0",
-    "better-sqlite3": "^12.6.0"
+    "csv-parser": "^3.2.1",
+    "dotenv": "^17.4.2",
+    "puppeteer": "^24.43.1",
+    "better-sqlite3": "^12.11.1"
   },
   "devDependencies": {
-    "@eslint/js": "^8.47.0",
+    "@eslint/js": "^10.0.1",
     "@swc/jest": "^0.2.39",
-    "@types/node": "^25.0.3",
     "@types/better-sqlite3": "^7.4.2",
-    "@types/yargs": "^17.0.35",
     "@types/jest": "^30.0.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.4",
-    "jest": "^30.2.0",
-    "prettier": "^3.7.4",
-    "rimraf": "^6.1.2",
+    "@types/node": "^26.6.12",
+    "@types/yargs": "^17.0.35",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "jest": "^30.5.2",
+    "prettier": "^3.10.3",
+    "rimraf": "^6.1.5",
+    "ts-jest": "^29.4.15",
     "tsconfig-paths": "^4.2.0",
-    "ts-jest": "^29.4.6",
-    "tsx": "^3.12.7",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.52.0",
-    "yargs": "^18.0.0"
+    "typescript-eslint": "^8.76.0",
+    "yargs": "^18.2.1"
+  },
+  "allowScripts": {
+    "puppeteer": true,
+    "better-sqlite3": true,
+    "esbuild": true,
+    "@swc/core": true,
+    "@parcel/watcher": false
   }
 }

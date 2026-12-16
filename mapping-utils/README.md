@@ -26,13 +26,13 @@ Within Google Maps, you can adjust the color and icons for the points.
 
 1. Clone this project
 2. Install pyenv, see https://github.com/pyenv/pyenv
-3. To set up the project run `source ./setup.sh` in the root of the project.  
+3. In this (`mapping-utils`) directory, run `source ./setup.sh`. It installs the Python version in `.python-version` with pyenv, creates `.venv` from it, installs dependencies with Poetry, and copies `sample.env` to `.env` if `.env` is missing.
 
 
 ### Run
 1. Update the values in `.env`.
    * You'll need to sign up for an eBird API key at ebird.org.
-2. `python src/circle_data.py`
+2. `python src/circle_data_csv.py` for CSV output, or `python src/circle_ebird_data_kml.py` for KML output.
 
 Here's an example of how this data can be used. Have a look at https://www.bloomingtoncbc.org/maps to see some more examples. Happy CBCing!
 

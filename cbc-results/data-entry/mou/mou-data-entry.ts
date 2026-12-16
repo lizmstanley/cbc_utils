@@ -291,10 +291,10 @@ async function setWeather(page: Page) {
         }
     }
 
-    let amPrecipType = getPrecipType(didRainAm, didSnowAm, noAmPrecip, unknownAmPrecip);
-    let amPrecipIntensity = getPrecipIntensity(amRain as string, amSnow as string);
-    let pmPrecipType = getPrecipType(didRainPm, didSnowPm, noPmPrecip, unknownPmPrecip);
-    let pmPrecipIntensity = getPrecipIntensity(pmRain as string, pmSnow as string);
+    const amPrecipType = getPrecipType(didRainAm, didSnowAm, noAmPrecip, unknownAmPrecip);
+    const amPrecipIntensity = getPrecipIntensity(amRain as string, amSnow as string);
+    const pmPrecipType = getPrecipType(didRainPm, didSnowPm, noPmPrecip, unknownPmPrecip);
+    const pmPrecipIntensity = getPrecipIntensity(pmRain as string, pmSnow as string);
     const amPrecipSelectText = getPrecipSelectText(amPrecipType, amPrecipIntensity);
     const pmPrecipSelectText = getPrecipSelectText(pmPrecipType, pmPrecipIntensity);
 

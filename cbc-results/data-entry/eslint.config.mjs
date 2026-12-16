@@ -16,9 +16,6 @@ export default tseslint.config(
     languageOptions: {
       ecmaVersion: 2022,
       sourceType: 'module',
-      globals: {
-        ...tseslint.globals.node, // Use Node.js globals
-      },
     },
     // Optional: Add specific rules or overrides here
     rules: {
