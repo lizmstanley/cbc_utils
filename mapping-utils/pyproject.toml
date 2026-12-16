@@ -9,10 +9,10 @@ authors = ["Liz Stanley <lizmstanley@gmail.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-geopy = "^2.4.1"
+geopy = "^2.5.0"
 python = "^3.13"
-python-dotenv = "1.0.1"
-requests = "^2.32.3"
+python-dotenv = "^1.2.4"
+requests = "^2.34.2"
 toml = "^0.10.2"
 
 [build-system]

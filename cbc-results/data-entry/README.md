@@ -41,8 +41,8 @@ have some technical/programming experience will likely have an easier time getti
    1. Some easier instructions (for Linux/Mac/Windows) here: https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/
 3. At a terminal in this (`cbc-results/data-entry`) directory, execute `nvm install $(cat .nvmrc)` to install the correct Node version
 4. `nvm use` to switch to that Node version
-5. Run `npm install` to install the project dependencies
-6. Copy the sample general .env file: `cp data-entry/sample.env .env`
+5. Run `npm ci` to install the project dependencies from the lockfile
+6. Copy the sample general .env file: `cp sample.env .env`
 7. Edit the `.env` file to update any general environment variables you want to set, if you want to change from the defaults.
    For example, you can change the name of the CSV file that contains your CBC results data
 8. For Audubon CBC data entry:
@@ -52,7 +52,7 @@ have some technical/programming experience will likely have an easier time getti
    1. In the `data-entry/mou` directory, copy the sample .env file: `cp sample.mou.env .mou.env`
    1. Edit `.mou.env` add your MOU CBC credentials and the count year.
 8. `npm run build` to compile the Typescript code
-9. `npm run start-aububon` to run the Audubon CBC data entry script
+9. `npm run start-audubon` to run the Audubon CBC data entry script
 10. `npm run start-mou` to run the MOU CBC data entry script
 11. At any time, if needed, you can run `npm run load-db` to reload the database from the CSV files
     1.  You can actually run both data entry scripts at the same time, if the data has already been loaded, since the database is not locked when reading.

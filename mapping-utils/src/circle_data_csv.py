@@ -1,4 +1,5 @@
 import csv
+import os
 
 from ebird import fetch_ebird_obs, fetch_ebird_hotspots
 from root_dir import CSV_DIR
@@ -37,6 +38,7 @@ def parse_ebird_hotspots():
 
 
 if __name__ == "__main__":
+    os.makedirs(CSV_DIR, exist_ok=True)
     parse_obs("notable")
     parse_obs("recent")
     parse_ebird_hotspots()
