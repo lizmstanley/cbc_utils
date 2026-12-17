@@ -1,0 +1,28 @@
+{
+  "name": "checklist-utils",
+  "version": "1.0.0",
+  "description": "Collect pending shared eBird checklists for the CBC account and check their species against the count form.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "pending": "tsx --env-file=.env pending-checklists.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "csv-stringify": "^6.9.0",
+    "puppeteer": "^24.43.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "allowScripts": {
+    "puppeteer": true,
+    "esbuild": true
+  }
+}
